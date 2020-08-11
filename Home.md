@@ -1,4 +1,4 @@
-#  Welcome to the CoreApiFundamentals wiki!
+#  Welcome to the CoreApiFundamentals wiki! 
 
 ## What this course will teach you:
 - Creating an API with ASP.NET Core
@@ -201,4 +201,5 @@ Execute Action -> Response
 > *  Content-Type: application/vnd.yourapp.camp.v1+json
 > *  Accept: application/vnd.yourapp.camp.v1+json
 
-
+*************
+> Pluralsight Courses by  [Shawn Wildermuth](https://app.pluralsight.com/profile/author/shawn-wildermuth)
