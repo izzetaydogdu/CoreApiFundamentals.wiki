@@ -21,35 +21,35 @@
 ## How Does HTTP Work?
 
                                 VERB       -POST
-                               HEADERS     -Content Length:11  
-                               CONTENT     -Hello World
-
+                                HEADERS     -Content Length:11  
+                                CONTENT     -Hello World
                                      Request
-                                ------------------>
- Client  -------------------------------------------------------------------------   Server
+                              ------------------>
 
-                                <-------------------
-                                     Response
+  > Client  -------------------------------------------------------------------------   Server
 
-                               STATUS CODE   -201
-                                HEADERS      -Content Type:text 
-                                CONTENT      -Hello World
+                                 <-------------------
+                                      Response
+                                STATUS CODE   -201
+                                 HEADERS      -Content Type:text 
+                                 CONTENT      -Hello World
 
-### GET
-- Retrieve a resource
+> ### GET
+> - Retrieve a resource
 
-### POST
-- Add a new resource
+> ### POST
+> - Add a new resource
 
-### PUT
-- Update an existing resource
+> ### PUT
+> - Update an existing resource
 
-### PATCH
-- Update an existing resource with set of changes
+> ### PATCH
+> - Update an existing resource with set of changes
 
-### DELETE
-- Remove the existing resource
+> ### DELETE
+> - Remove the existing resource
 
+**********
 ## What is REST?
 REpresentational State Transfer*
 - Concepts include :
@@ -69,11 +69,11 @@ URIs are just path to Resources
 
 **************
 
- **Camps**   **Location**
- 
- **Talk**
-
- **Speaker**
+>  **Camp**--------------> **Location**
+> 
+>  **Camp**--------------> **Talk**
+> 
+>  **Talk**-----------------> **Speaker**
 
 
 This are the entities!
@@ -82,15 +82,15 @@ This are the entities!
 
 ## Design the API 
 
-* http://..../[Route]
+> * http://..../[Route]
 
-* http://..../api/camps
-* http://..../api/camps/ATL2018
-* http://..../api/camps/ATL2018/talks
-* http://..../api/camps/ATL2018/talks?topic=database
-* http://..../api/camps/ATL018/talks/1
-* http://..../api/camps/ATL2018/talks/1/speaker
-* http://..../api/reloadconfig
+> * http://..../api/camps
+> * http://..../api/camps/ATL2018
+> * http://..../api/camps/ATL2018/talks
+> * http://..../api/camps/ATL2018/talks?topic=database
+> * http://..../api/camps/ATL018/talks/1
+> * http://..../api/camps/ATL2018/talks/1/speaker
+> * http://..../api/reloadconfig
 
 Action -> Controller
 Execute Action -> Response
@@ -171,34 +171,34 @@ Execute Action -> Response
 
 ## Versioning in the URI  
  
-// add package : Microsoft.AspNetCore.Mvc.Versioning
+> // add package :............ Microsoft.AspNetCore.Mvc.Versioning
 
-// URI Path     ..../api/v2/Camps
+> // URI Path................../api/v2/Camps
 
-// Query String ..../api/Camps?version=2.0
+> // Query String ............/api/Camps?version=2.0
 
 
 ### Versioning with Headers
 
-GET /api/camps HTTP/1.1
-Host: localhost:44388
-Content-Type: application/json
-X-Version: 2.0
+> * GET /api/camps HTTP/1.1
+> * Host: localhost:44388
+> * Content-Type: application/json
+> * X-Version: 2.0
 
 
 ### Versioning with Accept Header
 
-GET /api/camps HTTP/1.1
-Host: localhost:44388
-Content-Type: application/json
-Accept: application/json;version=2.0
+> * GET /api/camps HTTP/1.1
+> * Host: localhost:44388
+> * Content-Type: application/json
+> * Accept: application/json;version=2.0
 
 
 ### Versioning with Content Type
 
-GET /api/camps HTTP/1.1
-Host: localhost:44388
-Content-Type: application/vnd.yourapp.camp.v1+json
-Accept: application/vnd.yourapp.camp.v1+json
+> *  GET /api/camps HTTP/1.1
+> *  Host: localhost:44388
+> *  Content-Type: application/vnd.yourapp.camp.v1+json
+> *  Accept: application/vnd.yourapp.camp.v1+json
 
 
